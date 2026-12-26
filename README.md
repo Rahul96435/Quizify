@@ -1,4 +1,4 @@
-# QuizAI — AI-Powered Live Quiz Platform ![Quizify](ai-quiz-1-v8zl.onrender.com/)
+# QuizAI — AI-Powered Live Quiz Platform
 
 > A full-stack, production-ready real-time quiz platform powered by Google Gemini AI. Generate quizzes on any topic, host live games, and compete with friends — with real-time leaderboards, anti-cheat systems, and streak bonuses.
 
